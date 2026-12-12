@@ -1,6 +1,6 @@
 # Your Instant Noodles' One-Line Yelp Review of Your Life Choices
 
-> 1/5 stars: third packet this week, boiled in the unwashed mug at 2:07am for an essay due at nine - I'm not dinner, I'm the receipt for every decision since Tuesday.
+> 1/5 stars: third packet this week, boiled in the unwashed mug at 2:07am for an essay due at nine - I'm not dinner, I'm the receipt for every decision since Tuesday, and he licked the foil.
 
 An entry for the make.fun bounty "Your Instant Noodles' One-Line Yelp Review of Your Life Choices". The noodles finally review back: one star, third packet this week, and the foil licked clean. Running `main.ts` with Node writes the line to `/output/entry.txt`.
 
